@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>Leran Lu | Computational Physicist &amp; Developer</title>
+  <meta name="description" content="Leran Lu — PhD in Computational Physics at the University of Oulu. Research in 2D photocatalysts, DFT/MD simulations, scientific software (SEFFO), and applied AI engineering.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230F766E'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-size='28' font-weight='600' fill='%23FAF7F0'%3ELL%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" class="svg-sprite" width="0" height="0" aria-hidden="true">
+    <symbol id="icon-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+      <path d="M22 6l-10 7L2 6"/>
+    </symbol>
+    <symbol id="icon-github" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12z"/>
+    </symbol>
+    <symbol id="icon-linkedin" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+    </symbol>
+    <symbol id="icon-play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M6 4l14 8-14 8V4z"/>
+    </symbol>
+    <symbol id="icon-file" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+      <path d="M14 2v6h6"/>
+      <path d="M16 13H8"/>
+      <path d="M16 17H8"/>
+    </symbol>
+    <symbol id="icon-external" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M7 17L17 7"/>
+      <path d="M7 7h10v10"/>
+    </symbol>
+  </svg>
+
+  <a href="#main-heading" class="skip-link visually-hidden">Skip to main content</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <span class="brand-name">Leran Lu</span>
+        <span class="brand-role">Computational Physicist &amp; Developer</span>
+      </a>
+      <nav class="primary-nav" aria-label="Primary">
+        <ul class="nav-links" role="list">
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#publications" class="nav-link">Publications</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <a href="#contact" class="btn btn-primary btn-sm">
+          <svg class="icon icon-sm" aria-hidden="true" focusable="false"><use href="#icon-mail"/></svg>
+          <span>Contact</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="band">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">PhD in Physics · University of Oulu · Finland</p>
+          <h1 id="main-heading" class="hero-title" tabindex="-1">Computational physics, AI, and research software.</h1>
+          <p class="hero-lead">
+            I am Leran Lu, a PhD in Computational Physics studying 2D photocatalysts, hydrogen diffusion, and automated materials discovery. Fluent in Chinese and English, I am seeking roles as a postdoctoral researcher, data scientist, or software engineer.
+          </p>
+          <div class="hero-actions">
+            <a href="mailto:luleran2010@hotmail.com" class="btn btn-primary">
+              <svg class="icon icon-sm" aria-hidden="true" focusable="false"><use href="#icon-mail"/></svg>
+              <span>Email</span>
+            </a>
+            <a href="https://github.com/luleran2010" target="_blank" rel="noopener noreferrer" class="icon-btn" aria-label="GitHub profile" title="GitHub">
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-github"/></svg>
+            </a>
+            <a href="https://www.linkedin.com/in/leran-lu-427b97198/" target="_blank" rel="noopener noreferrer" class="icon-btn" aria-label="LinkedIn profile" title="LinkedIn">
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-linkedin"/></svg>
+            </a>
+          </div>
+          <div class="hero-rule" aria-hidden="true"></div>
+          <dl class="meta-strip">
+            <div class="meta-item">
+              <dt class="meta-label">Focus</dt>
+              <dd class="meta-value">2D Materials, DFT &amp; Applied AI</dd>
+            </div>
+            <div class="meta-item">
+              <dt class="meta-label">Languages</dt>
+              <dd class="meta-value">Chinese, English</dd>
+            </div>
+            <div class="meta-item">
+              <dt class="meta-label">Open Roles</dt>
+              <dd class="meta-value">Postdoc · Data Science · Software</dd>
+            </div>
+          </dl>
+        </div>
+
+        <figure class="hero-portrait">
+          <img
+            src="assets/portfolio.jpg"
+            alt="Leran Lu"
+            width="725"
+            height="906"
+            class="portrait-img"
+            fetchpriority="high"
+            decoding="async"
+          >
+          <figcaption class="portrait-caption">Leran Lu · NANOMO, University of Oulu</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="band band-subtle">
+      <div class="container section-stack">
+        <div class="section-header">
+          <p class="eyebrow">01 / Projects</p>
+          <h2 id="projects-heading" class="section-title">Research software and full-stack prototypes</h2>
+          <p class="section-subtitle">
+            Computational physics tools, scientific visualization plugins, and AI-assisted web applications.
+          </p>
+        </div>
+
+        <div class="featured-grid">
+          <article class="project-card">
+            <div class="project-card-top">
+              <p class="mono-meta">2024–2025 · Computer Physics Communications</p>
+              <h3 class="card-title">SEFFO: 2D Adsorption Site Screener</h3>
+              <p class="card-body">
+                Algorithm for automated screening and enumeration of adsorption sites and configurations on 2D material surfaces using force-field optimization and DFT calculation loops.
+              </p>
+              <ul class="tag-list" role="list">
+                <li class="tag">Python</li>
+                <li class="tag">DFT / VASP</li>
+                <li class="tag">Force-Field</li>
+              </ul>
+            </div>
+            <div class="card-links">
+              <a href="https://github.com/luleran2010/SEFFO" target="_blank" rel="noopener noreferrer" class="icon-btn icon-btn-sm" aria-label="GitHub repository for SEFFO" title="SEFFO on GitHub">
+                <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-github"/></svg>
+              </a>
+              <a href="https://doi.org/10.1016/j.cpc.2024.109440" target="_blank" rel="noopener noreferrer" class="btn-chip" aria-label="Paper DOI for SEFFO" title="Paper DOI">
+                <svg class="icon icon-sm" aria-hidden="true" focusable="false"><use href="#icon-file"/></svg>
+                <span>DOI</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-card-top">
+              <p class="mono-meta">Oct–Nov 2026 · Demola Challenge, Oulu</p>
+              <h3 class="card-title">Sustainability Storyteller</h3>
+              <p class="card-body">
+                Full-stack AI-assisted workspace translating fragmented engineering files, EPDs, and telemetry into customer stories where every figure is cited or computed by code.
+              </p>
+              <ul class="tag-list" role="list">
+                <li class="tag">Full-Stack Lead</li>
+                <li class="tag">Applied AI</li>
+                <li class="tag">Data Traceability</li>
+              </ul>
+            </div>
+            <div class="card-links">
+              <a href="portfolio/sustainability-storyteller/index.html" class="inline-link">
+                <span>Portfolio</span>
+                <svg class="icon icon-sm" aria-hidden="true" focusable="false"><use href="#icon-external"/></svg>
+              </a>
+              <a href="https://github.com/luleran2010/storyteller" target="_blank" rel="noopener noreferrer" class="icon-btn icon-btn-sm" aria-label="GitHub repository for Sustainability Storyteller" title="Sustainability Storyteller on GitHub">
+                <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-github"/></svg>
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <ul class="project-list" role="list">
+          <li class="project-row">
+            <div class="project-row-left">
+              <h3 class="row-title">OurSport</h3>
+              <p class="mono-meta">JunctionX Oulu 2026 · Oct 2026</p>
+            </div>
+            <div class="project-row-right">
+              <p class="card-body">
+                React 19 + FastAPI tournament manager with live mobile scoring and AI-written match coverage in Finnish, English, and Bengali. Frontend design and API integration.
+              </p>
+              <div class="card-links">
+                <a href="https://github.com/luleran2010/OurSport2026" target="_blank" rel="noopener noreferrer" class="icon-btn icon-btn-sm" aria-label="GitHub repository for OurSport" title="OurSport on GitHub">
+                  <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-github"/></svg>
+                </a>
+                <a href="https://youtu.be/fKhR1SUV5xI?si=3jIh79fAuTrE7nNx" target="_blank" rel="noopener noreferrer" class="icon-btn icon-btn-sm" aria-label="Demo video for OurSport" title="Watch OurSport demo video">
+                  <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-play"/></svg>
+                </a>
+              </div>
+            </div>
+          </li>
+
+          <li class="project-row">
+            <div class="project-row-left">
+              <h3 class="row-title">Veusz-Plugins</h3>
+              <p class="mono-meta">Scientific Tooling · Python, pymatgen, h5py</p>
+            </div>
+            <div class="project-row-right">
+              <p class="card-body">
+                Veusz plugins for direct visualization of VASP band structures, density of states (DOS), OSZICAR convergence, and Phonopy phonon dispersion.
+              </p>
+            </div>
+          </li>
+
+          <li class="project-row">
+            <div class="project-row-left">
+              <h3 class="row-title">Smart Brain Band &amp; Data Traceability</h3>
+              <p class="mono-meta">NeuroChallenge 2025 &amp; JunctionX Oulu 2025</p>
+            </div>
+            <div class="project-row-right">
+              <p class="card-body">
+                Frontend implementation for an EEG-based sleep monitoring framework, plus full-stack team lead on a traceable data management and analysis prototype.
+              </p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Publications -->
+    <section id="publications" class="band">
+      <div class="container pub-wrap">
+        <div class="section-header">
+          <p class="eyebrow">02 / Publications</p>
+          <h2 id="publications-heading" class="section-title">Peer-reviewed articles and manuscripts</h2>
+        </div>
+
+        <ol class="pub-list" role="list">
+          <li class="pub-row">
+            <span class="pub-year">2026</span>
+            <div class="pub-body">
+              <p class="pub-title">Theoretical Mechanistic Study of 2D Nickel Tellurate for Hydrogen Evolution Reaction</p>
+              <p class="pub-authors"><strong>Leran Lu</strong>, Romain Botella, and Wei Cao</p>
+              <p class="pub-venue">International Journal of Hydrogen Energy (Submitted)</p>
+            </div>
+          </li>
+
+          <li class="pub-row">
+            <span class="pub-year">2025</span>
+            <div class="pub-body">
+              <p class="pub-title">Screener and Enumerator with Force-Field Optimization (SEFFO): Algorithm for Searching Adsorption Sites and Configurations on 2D Materials</p>
+              <p class="pub-authors"><strong>Leran Lu</strong>, Wei Cao, and Romain Botella</p>
+              <p class="pub-venue">
+                Computer Physics Communications 308, 109440 ·
+                <a href="https://doi.org/10.1016/j.cpc.2024.109440" target="_blank" rel="noopener noreferrer" class="pub-doi">doi:10.1016/j.cpc.2024.109440<svg class="icon icon-xs" aria-hidden="true" focusable="false"><use href="#icon-external"/></svg></a>
+              </p>
+            </div>
+          </li>
+
+          <li class="pub-row">
+            <span class="pub-year">2024</span>
+            <div class="pub-body">
+              <p class="pub-title">Activating Two-Dimensional Semiconductors for Photocatalysis: A Cross-Dimensional Strategy</p>
+              <p class="pub-authors">R. Botella, W. Cao, J. Celis, et al.</p>
+              <p class="pub-venue">
+                Journal of Physics: Condensed Matter 36(14), 141501 ·
+                <a href="https://doi.org/10.1088/1361-648X/ad14c8" target="_blank" rel="noopener noreferrer" class="pub-doi">doi:10.1088/1361-648X/ad14c8<svg class="icon icon-xs" aria-hidden="true" focusable="false"><use href="#icon-external"/></svg></a>
+              </p>
+            </div>
+          </li>
+
+          <li class="pub-row">
+            <span class="pub-year">2023</span>
+            <div class="pub-body">
+              <p class="pub-title">Theoretical Study of Stability of Halogen-Defective Trihalide Monolayers: Cases of AlI<sub>3</sub>, AsI<sub>3</sub>, and IrBr<sub>3</sub></p>
+              <p class="pub-authors"><strong>Leran Lu</strong>, Romain Botella, and Wei Cao</p>
+              <p class="pub-venue">
+                Physica Status Solidi (b) 260(9), 2300001 ·
+                <a href="https://doi.org/10.1002/pssb.202300001" target="_blank" rel="noopener noreferrer" class="pub-doi">doi:10.1002/pssb.202300001<svg class="icon icon-xs" aria-hidden="true" focusable="false"><use href="#icon-external"/></svg></a>
+              </p>
+            </div>
+          </li>
+
+          <li class="pub-row">
+            <span class="pub-year">2022</span>
+            <div class="pub-body">
+              <p class="pub-title">Microscopic Diffusion of Atomic Hydrogen and Water in HER Catalyst MoS<sub>2</sub> Revealed by Neutron Scattering</p>
+              <p class="pub-authors">Vitalii Kuznetsov, <strong>Leran Lu</strong>, Michael M. Koza, et al.</p>
+              <p class="pub-venue">
+                The Journal of Physical Chemistry C 126(51), 21667–21680 ·
+                <a href="https://doi.org/10.1021/acs.jpcc.2c03848" target="_blank" rel="noopener noreferrer" class="pub-doi">doi:10.1021/acs.jpcc.2c03848<svg class="icon icon-xs" aria-hidden="true" focusable="false"><use href="#icon-external"/></svg></a>
+              </p>
+            </div>
+          </li>
+
+          <li class="pub-row">
+            <span class="pub-year">2020</span>
+            <div class="pub-body">
+              <p class="pub-title">Engineering a Light–Matter Strong Coupling Regime in Perovskite-Based Plasmonic Metasurface: Quasi-Bound State in the Continuum and Exceptional Points</p>
+              <p class="pub-authors"><strong>Leran Lu</strong>, Quynh Le-Van, Lydie Ferrier, et al.</p>
+              <p class="pub-venue">
+                Photonics Research 8(12), A91–A100 ·
+                <a href="https://doi.org/10/gmqb4j" target="_blank" rel="noopener noreferrer" class="pub-doi">doi:10/gmqb4j<svg class="icon icon-xs" aria-hidden="true" focusable="false"><use href="#icon-external"/></svg></a>
+              </p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Research Experience & Education -->
+    <section id="background" class="band band-subtle">
+      <div class="container background-grid">
+        <div id="experience" class="experience-col">
+          <div class="section-header">
+            <p class="eyebrow">03 / Experience</p>
+            <h2 class="section-title">Research experience</h2>
+          </div>
+
+          <ul class="exp-list" role="list">
+            <li class="exp-item">
+              <p class="mono-meta">Feb 2022 – Jun 2026 · NANOMO, University of Oulu</p>
+              <h3 class="row-title">Theoretical study of water splitting on 2D materials</h3>
+              <p class="card-body">
+                HER mechanism study on 2D NTO structures, SEFFO adsorption site screener and enumerator, and stability analysis of halogen-defective trihalide monolayers.
+              </p>
+            </li>
+
+            <li class="exp-item">
+              <p class="mono-meta">May 2021 – Sep 2021 · Institut Laue-Langevin, Grenoble, France</p>
+              <h3 class="row-title">Simulation of hydrogen mobility in alternative catalyst materials</h3>
+              <p class="card-body">
+                Molecular dynamics simulations and quasi-elastic neutron scattering spectrum modeling of hydrogen diffusion.
+              </p>
+            </li>
+
+            <li class="exp-item">
+              <p class="mono-meta">Jan 2020 – Feb 2020 · École Centrale de Lyon, France</p>
+              <h3 class="row-title">Hybrid photonic-plasmonic crystals in perovskite metasurfaces</h3>
+              <p class="card-body">
+                Spin-coating fabrication of perovskite photonic crystals, angle-resolved optical reflectivity and transmission measurements, and optical dispersion simulation.
+              </p>
+            </li>
+          </ul>
+        </div>
+
+        <div id="education" class="education-card">
+          <div class="section-header">
+            <p class="eyebrow">04 / Education</p>
+            <h2 class="card-title">Academic background</h2>
+          </div>
+
+          <ul class="edu-list" role="list">
+            <li class="edu-item">
+              <span class="edu-years">2022 – 2026</span>
+              <h3 class="edu-degree">PhD in Physics</h3>
+              <p class="edu-detail">University of Oulu, Finland</p>
+              <p class="edu-detail">
+                Dissertation: Integrated Computational Study on Structural Stability, Automated Configurational Discovery, and the Water Splitting Mechanism of 2D Photocatalysts. Supervisors: Prof. Wei Cao, Dr. Romain Botella.
+              </p>
+            </li>
+
+            <li class="edu-item">
+              <span class="edu-years">2019 – 2021</span>
+              <h3 class="edu-degree">MSc in Nanoscience and Technology</h3>
+              <p class="edu-detail">Université Claude Bernard Lyon 1 (UCBL), France</p>
+              <p class="edu-detail">
+                Thesis: Simulation of Hydrogen Mobility in Alternative Catalyst Materials. Supervisor: Dr. Peter Fouquet (ILL).
+              </p>
+            </li>
+
+            <li class="edu-item">
+              <span class="edu-years">2015 – 2019</span>
+              <h3 class="edu-degree">BEng in Material Physics</h3>
+              <p class="edu-detail">University of Science and Technology Beijing (USTB), China</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-main">
+        <div class="footer-copy">
+          <p class="eyebrow footer-eyebrow">05 / Contact</p>
+          <h2 class="footer-title">Open to research and engineering roles</h2>
+          <p class="footer-body">
+            Currently exploring opportunities as a postdoctoral researcher, data scientist, or software engineer. Reach out by email or connect on GitHub and LinkedIn.
+          </p>
+        </div>
+
+        <div class="footer-actions">
+          <a href="mailto:luleran2010@hotmail.com" class="btn btn-primary footer-email">
+            <svg class="icon icon-sm" aria-hidden="true" focusable="false"><use href="#icon-mail"/></svg>
+            <span>luleran2010@hotmail.com</span>
+          </a>
+          <div class="footer-social">
+            <a href="https://github.com/luleran2010" target="_blank" rel="noopener noreferrer" class="icon-btn icon-btn-inverse" aria-label="GitHub · luleran2010" title="GitHub · luleran2010">
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-github"/></svg>
+            </a>
+            <a href="https://www.linkedin.com/in/leran-lu-427b97198/" target="_blank" rel="noopener noreferrer" class="icon-btn icon-btn-inverse" aria-label="LinkedIn · Leran Lu" title="LinkedIn · Leran Lu">
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-linkedin"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-colophon">
+        <span>© 2026 Leran Lu · Oulu, Finland</span>
+        <span>Computational Physics · Applied AI · Software Engineering</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

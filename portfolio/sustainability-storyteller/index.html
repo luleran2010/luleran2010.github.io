@@ -1,0 +1,1013 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sustainability Storyteller — Portfolio | Leran Lu</title>
+  <meta name="description" content="Full-stack prototype case study by Leran Lu: helping in-house sustainability experts turn fragmented engineering data into auditable B2B customer narratives.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link visually-hidden">Skip to main content</a>
+  <div id="live-announcer" class="visually-hidden" aria-live="polite" aria-atomic="true"></div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#hero" class="brand">
+        <span class="brand-name">Leran Lu</span>
+        <span class="brand-role">· Full-Stack Developer · Oulu</span>
+      </a>
+      <nav class="primary-nav" aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="#challenge" class="nav-link">The Challenge</a></li>
+          <li><a href="#platform" class="nav-link">Platform</a></li>
+          <li><a href="#prototype" class="nav-link">Prototype</a></li>
+          <li><a href="#fullstack" class="nav-link">Full-Stack</a></li>
+          <li><a href="#links" class="nav-link">Links</a></li>
+        </ul>
+        <button type="button" class="btn btn-primary" data-open-demo>Watch Demo</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <!-- Hero Section -->
+    <section id="hero" class="band band-canvas">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Demola Oulu 2026 · Built for B2B Sustainability Teams</p>
+          <h1 class="h1-hero">Turning engineering data into credible customer stories</h1>
+          <p class="lead">
+            A full-stack workspace I built so in-house sustainability experts can turn scattered engineering files into auditable environmental figures and B2B customer narratives.
+          </p>
+          <div class="hero-actions">
+            <button type="button" class="btn btn-lg btn-primary" data-open-demo>Watch Demo Showcase</button>
+            <a href="https://github.com/luleran2010/storyteller" target="_blank" rel="noopener noreferrer" class="btn btn-lg btn-secondary">View GitHub Repository</a>
+          </div>
+          <div class="hero-rule" aria-hidden="true"></div>
+          <dl class="meta-strip">
+            <div class="meta-item">
+              <dt class="meta-label">MY ROLE</dt>
+              <dd class="meta-value">Full-Stack Prototype Lead</dd>
+            </div>
+            <div class="meta-item">
+              <dt class="meta-label">TARGET AUDIENCE</dt>
+              <dd class="meta-value">In-House Sustainability &amp; B2B</dd>
+            </div>
+            <div class="meta-item">
+              <dt class="meta-label">VALIDATION</dt>
+              <dd class="meta-value">Proventia &amp; IT Interviews</dd>
+            </div>
+          </dl>
+        </div>
+
+        <!-- Interactive Live App Window Mockup -->
+        <div class="app-window" aria-label="Interactive Storyteller workspace preview">
+          <div class="app-topbar">
+            <div class="app-topbar-left">
+              <svg aria-hidden="true" width="36" height="10" viewBox="0 0 36 10">
+                <circle cx="5" cy="5" r="3.5" fill="#4B5E63"/>
+                <circle cx="17" cy="5" r="3.5" fill="#4B5E63"/>
+                <circle cx="29" cy="5" r="3.5" fill="#5EEAD4"/>
+              </svg>
+              <span class="app-title">Storyteller · Wartsilli Oyj · 2025</span>
+            </div>
+            <span class="pill pill-dark">Anna Analyst</span>
+          </div>
+
+          <div class="app-body">
+            <aside class="app-sidebar" aria-label="Workspace navigation preview">
+              <span class="app-nav-static">Overview</span>
+              <span class="app-nav-static">Documents · 55</span>
+              <span class="app-nav-static">Facts · 70</span>
+              <button type="button" class="app-nav-btn" data-app-view="issues" aria-pressed="false">Issues · 11</button>
+              <button type="button" class="app-nav-btn" data-app-view="calculations" aria-pressed="true">Calculations</button>
+              <button type="button" class="app-nav-btn" data-app-view="claims" aria-pressed="false">Claims · 2</button>
+              <button type="button" class="app-nav-btn" data-app-view="narratives" aria-pressed="false">Narratives</button>
+              <span class="app-nav-static">Ask Chat</span>
+            </aside>
+
+            <div class="app-main" id="app-main-pane">
+              <!-- Calculations View (Default) -->
+              <div data-view-panel="calculations">
+                <div class="app-pane-head">
+                  <span class="app-pane-title">GHG intensity of energy used on board</span>
+                  <span class="pill pill-accent">current</span>
+                </div>
+                <div class="kpi-grid" style="margin-top: 12px;">
+                  <div class="kpi-chip kpi-chip-accent">
+                    <span class="kpi-val">90.01</span>
+                    <span class="kpi-unit">gCO2eq/MJ</span>
+                  </div>
+                  <div class="kpi-chip">
+                    <span class="kpi-val">-310.6</span>
+                    <span class="kpi-unit">tCO2eq</span>
+                  </div>
+                  <div class="kpi-chip">
+                    <span class="kpi-val">201,977</span>
+                    <span class="kpi-unit">EUR</span>
+                  </div>
+                  <div class="kpi-chip">
+                    <span class="kpi-val">82.77%</span>
+                    <span class="kpi-unit">FuelEU</span>
+                  </div>
+                </div>
+
+                <div class="chart-card" style="margin-top: 12px;">
+                  <div class="chart-head">
+                    <span class="chart-head-title">FuelEU 2025 Breakdown (Annex I, Eq. 1)</span>
+                    <span class="chart-head-limit">Limit: 89.34</span>
+                  </div>
+                  <div class="stacked-bar-wrap" role="group" aria-label="FuelEU emissions breakdown bar">
+                    <button type="button" class="bar-seg bar-seg-wtt" data-bar-seg="wtt" aria-label="Well-to-tank: 16.40 gCO2eq/MJ"></button>
+                    <button type="button" class="bar-seg bar-seg-ttw" data-bar-seg="ttw" aria-label="Tank-to-wake: 73.61 gCO2eq/MJ"></button>
+                    <button type="button" class="bar-limit-btn" data-bar-seg="limit" aria-label="2025 FuelEU limit: 89.34 gCO2eq/MJ"></button>
+                  </div>
+                  <div class="chart-legend">
+                    <button type="button" class="legend-btn" data-bar-seg="wtt" aria-pressed="true">
+                      <span class="swatch swatch-wtt" aria-hidden="true"></span>WtT 16.40
+                    </button>
+                    <button type="button" class="legend-btn" data-bar-seg="ttw" aria-pressed="false">
+                      <span class="swatch swatch-ttw" aria-hidden="true"></span>TtW 73.61
+                    </button>
+                    <button type="button" class="legend-btn" data-bar-seg="limit" aria-pressed="false">
+                      <span class="swatch-limit" aria-hidden="true"></span>2025 Limit 89.34
+                    </button>
+                  </div>
+                  <p class="chart-detail-line" id="bar-detail-text">
+                    WtT 16.40 gCO2eq/MJ (18.2%) — MGO &amp; LNG upstream fuel production emissions.
+                  </p>
+                </div>
+
+                <div class="cited-strip" style="margin-top: 12px;">
+                  <div class="cited-strip-head">
+                    <span class="cited-strip-tag">VERIFIED B2B STATEMENT</span>
+                    <span class="cited-strip-sign">Approved by Henrik</span>
+                  </div>
+                  <p class="cited-strip-quote">
+                    “W-32DF achieves 188 g/kWh at 100% load and 3.0 g CH4/kWh methane slip — traced to FAT_report_W-32DF.md &amp; V01 voyages.”
+                  </p>
+                </div>
+              </div>
+
+              <!-- Issues View -->
+              <div data-view-panel="issues" hidden>
+                <div class="app-pane-head">
+                  <span class="app-pane-title">Data issues review queue</span>
+                  <span class="pill pill-warning">6 open conflicts</span>
+                </div>
+                <div class="app-alt-list" style="margin-top: 12px;">
+                  <div class="app-alt-row">
+                    <div class="app-alt-row-head">
+                      <strong>Conflict · assumption.cruise.hours</strong>
+                      <span class="pill pill-warning">Affects 2 traces</span>
+                    </div>
+                    <p class="problem-row-desc">Methodology note states 5,500 h/yr vs customer email stating 6,000 h/yr.</p>
+                  </div>
+                  <div class="app-alt-row">
+                    <div class="app-alt-row-head">
+                      <strong>Plausibility flag · Annual report 2025</strong>
+                      <span class="pill pill-accent">1 flag</span>
+                    </div>
+                    <p class="problem-row-desc">Requires analyst confirmation before headline totals freeze.</p>
+                  </div>
+                  <div class="app-alt-row">
+                    <div class="app-alt-row-head">
+                      <strong>Missing input · Aurora Spirit MGO</strong>
+                      <span class="pill pill-accent">Request sent</span>
+                    </div>
+                    <p class="problem-row-desc">Tracked data request logged for voyage report 2025.</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Claims View -->
+              <div data-view-panel="claims" hidden>
+                <div class="app-pane-head">
+                  <span class="app-pane-title">Company claims register</span>
+                  <span class="pill pill-danger">C02 Rejected</span>
+                </div>
+                <div class="app-alt-list" style="margin-top: 12px;">
+                  <div class="claim-alert">
+                    <span class="claim-alert-tag">REJECTED · C02</span>
+                    <p class="claim-alert-text">“W-32DF is a zero-emission ready engine.” — No zero-carbon fuel validated; capability claim without reduction evidence.</p>
+                  </div>
+                  <div class="app-alt-row">
+                    <div class="app-alt-row-head">
+                      <strong>Where detected</strong>
+                      <span class="pill pill-warning">2 customer emails</span>
+                    </div>
+                    <p class="problem-row-desc">Flagged in email_customer_K3_W-32DF.eml &amp; email_customer_W-32DF_offer.eml before reuse.</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Narratives View -->
+              <div data-view-panel="narratives" hidden>
+                <div class="app-pane-head">
+                  <span class="app-pane-title">W-32DF emission · Customer audience</span>
+                  <span class="pill pill-accent">Step 5 · Exported</span>
+                </div>
+                <div class="app-alt-list" style="margin-top: 12px;">
+                  <div class="app-alt-row">
+                    <div class="app-alt-row-head">
+                      <strong>Pipeline status</strong>
+                      <span class="pill pill-accent">0 warnings</span>
+                    </div>
+                    <p class="problem-row-desc">Request → Content Plan (4 statements) → Citation-checked Draft → Approved by Henrik → PDF + Sources Appendix.</p>
+                  </div>
+                  <div class="cited-strip">
+                    <div class="cited-strip-head">
+                      <span class="cited-strip-tag">FROZEN WITH 6 TRACE IDS</span>
+                      <span class="cited-strip-sign">29 Nov 2026</span>
+                    </div>
+                    <p class="cited-strip-quote">“The W-32DF engine has a rated power of 8.6 MW [1] and methane slip of 3.0 g CH4/kWh [3].”</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 01: The B2B Communication Gap -->
+    <section id="challenge" class="band band-subtle">
+      <div class="container problem-grid">
+        <div class="problem-intro">
+          <p class="eyebrow">01 · The B2B Communication Gap</p>
+          <h2 class="h2-section">The data exists. Turning it into trusted customer answers is the bottleneck.</h2>
+          <figure class="editorial-figure">
+            <div class="editorial-illustration-frame">
+              <svg role="img" viewBox="0 0 440 275" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <title>Scattered marine telemetry, reports, charts, and emails funneled into a single verified report</title>
+                <rect width="440" height="275" fill="#FAF7F0"/>
+                <circle cx="28" cy="28" r="1.5" fill="#E5DFD3"/><circle cx="56" cy="28" r="1.5" fill="#E5DFD3"/>
+                <circle cx="28" cy="247" r="1.5" fill="#E5DFD3"/><circle cx="56" cy="247" r="1.5" fill="#E5DFD3"/>
+                <g transform="translate(26, 36)">
+                  <rect x="14" y="6" width="12" height="12" rx="1.5" fill="#E5DFD3" stroke="#18272B" stroke-width="1.5"/>
+                  <rect x="20" y="0" width="3" height="6" fill="#18272B"/>
+                  <rect x="30" y="10" width="14" height="8" rx="1" fill="#0F766E"/>
+                  <rect x="46" y="10" width="14" height="8" rx="1" fill="#CBD5D8"/>
+                  <rect x="30" y="2" width="14" height="7" rx="1" fill="#B45309"/>
+                  <path d="M6 18 L72 18 L64 28 L12 28 Z" fill="#18272B"/>
+                  <path d="M4 33 Q20 30 36 33 T68 33" stroke="#0F766E" stroke-width="1.5" stroke-linecap="round"/>
+                </g>
+                <g transform="translate(116, 26) rotate(-7)">
+                  <rect x="0" y="0" width="46" height="58" rx="3" fill="#FFFFFF" stroke="#18272B" stroke-width="1.5"/>
+                  <rect x="7" y="8" width="22" height="4" rx="1" fill="#B45309"/>
+                  <rect x="7" y="17" width="32" height="2.5" rx="1" fill="#CBD5D8"/>
+                  <rect x="7" y="23" width="28" height="2.5" rx="1" fill="#CBD5D8"/>
+                  <rect x="7" y="29" width="30" height="2.5" rx="1" fill="#CBD5D8"/>
+                  <rect x="7" y="39" width="16" height="11" rx="1.5" fill="#E6F4F1" stroke="#0F766E" stroke-width="1"/>
+                </g>
+                <g transform="translate(28, 108)">
+                  <rect x="0" y="0" width="58" height="44" rx="4" fill="#FFFFFF" stroke="#E5DFD3" stroke-width="1.5"/>
+                  <line x1="8" y1="35" x2="50" y2="35" stroke="#18272B" stroke-width="1.5"/>
+                  <rect x="11" y="22" width="7" height="13" rx="1" fill="#18272B"/>
+                  <rect x="21" y="13" width="7" height="22" rx="1" fill="#B45309"/>
+                  <rect x="31" y="18" width="7" height="17" rx="1" fill="#CBD5D8"/>
+                  <rect x="41" y="9" width="7" height="26" rx="1" fill="#0F766E"/>
+                </g>
+                <g transform="translate(106, 110)">
+                  <rect x="5" y="4" width="42" height="52" rx="3" fill="#E5DFD3"/>
+                  <rect x="0" y="0" width="42" height="52" rx="3" fill="#FFFFFF" stroke="#18272B" stroke-width="1.5"/>
+                  <rect x="7" y="9" width="24" height="3.5" rx="1" fill="#18272B"/>
+                  <rect x="7" y="17" width="28" height="2.5" rx="1" fill="#CBD5D8"/>
+                  <rect x="7" y="23" width="22" height="2.5" rx="1" fill="#CBD5D8"/>
+                  <rect x="7" y="29" width="26" height="2.5" rx="1" fill="#CBD5D8"/>
+                </g>
+                <g transform="translate(34, 186)">
+                  <rect x="0" y="0" width="50" height="34" rx="3" fill="#FFFFFF" stroke="#18272B" stroke-width="1.5"/>
+                  <path d="M2 2 L25 19 L48 2" stroke="#18272B" stroke-width="1.5" stroke-linejoin="round"/>
+                </g>
+                <g transform="translate(104, 192) rotate(5)">
+                  <rect x="0" y="0" width="46" height="32" rx="3" fill="#F3EFE6" stroke="#18272B" stroke-width="1.5"/>
+                  <path d="M2 2 L23 17 L44 2" stroke="#B45309" stroke-width="1.5" stroke-linejoin="round"/>
+                </g>
+                <path d="M174 55 L208 55 Q220 55 228 70 L248 108 Q256 120 270 120 L296 120" stroke="#0F766E" stroke-width="2" stroke-linecap="round"/>
+                <path d="M168 132 L296 132" stroke="#0F766E" stroke-width="2" stroke-linecap="round"/>
+                <path d="M162 208 L208 208 Q220 208 228 193 L248 156 Q256 144 270 144 L296 144" stroke="#0F766E" stroke-width="2" stroke-linecap="round"/>
+                <path d="M104 72 L204 72 Q216 72 224 84 L240 108 Q248 112 260 112 L296 112" stroke="#5EEAD4" stroke-width="1.5" stroke-linecap="round"/>
+                <path d="M104 176 L204 176 Q216 176 224 166 L240 156 Q248 152 260 152 L296 152" stroke="#5EEAD4" stroke-width="1.5" stroke-linecap="round"/>
+                <circle cx="296" cy="112" r="2.5" fill="#0F766E"/>
+                <circle cx="296" cy="120" r="2.5" fill="#0F766E"/>
+                <circle cx="296" cy="132" r="3" fill="#0F766E"/>
+                <circle cx="296" cy="144" r="2.5" fill="#0F766E"/>
+                <circle cx="296" cy="152" r="2.5" fill="#0F766E"/>
+                <g transform="translate(304, 46)">
+                  <rect x="6" y="6" width="102" height="176" rx="6" fill="#E5DFD3"/>
+                  <rect x="0" y="0" width="102" height="176" rx="6" fill="#FFFFFF" stroke="#18272B" stroke-width="1.5"/>
+                  <rect x="14" y="20" width="52" height="7" rx="2" fill="#18272B"/>
+                  <rect x="14" y="33" width="36" height="4" rx="1.5" fill="#0F766E"/>
+                  <line x1="14" y1="47" x2="88" y2="47" stroke="#E5DFD3" stroke-width="1.5"/>
+                  <rect x="14" y="57" width="74" height="4" rx="1.5" fill="#CBD5D8"/>
+                  <rect x="14" y="66" width="60" height="4" rx="1.5" fill="#CBD5D8"/>
+                  <rect x="14" y="75" width="68" height="4" rx="1.5" fill="#CBD5D8"/>
+                  <rect x="14" y="90" width="34" height="24" rx="3" fill="#E6F4F1" stroke="#0F766E" stroke-width="1"/>
+                  <rect x="20" y="97" width="22" height="4" rx="1" fill="#0F766E"/>
+                  <rect x="20" y="104" width="14" height="3" rx="1" fill="#115E59"/>
+                  <rect x="54" y="90" width="34" height="24" rx="3" fill="#FAF7F0" stroke="#E5DFD3" stroke-width="1"/>
+                  <rect x="60" y="97" width="22" height="4" rx="1" fill="#18272B"/>
+                  <rect x="60" y="104" width="16" height="3" rx="1" fill="#4B5E63"/>
+                  <line x1="14" y1="156" x2="88" y2="156" stroke="#18272B" stroke-width="1.5"/>
+                  <rect x="20" y="138" width="10" height="18" rx="1.5" fill="#0F766E"/>
+                  <rect x="36" y="128" width="10" height="28" rx="1.5" fill="#18272B"/>
+                  <rect x="52" y="134" width="10" height="22" rx="1.5" fill="#0F766E"/>
+                  <rect x="68" y="124" width="10" height="32" rx="1.5" fill="#18272B"/>
+                  <circle cx="96" cy="4" r="18" fill="#0F766E" stroke="#FAF7F0" stroke-width="3"/>
+                  <path d="M88 4 L94 10 L105 -2" stroke="#FAF7F0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </g>
+              </svg>
+            </div>
+            <figcaption class="editorial-caption">
+              Informed by desk research across Proventia, Oulun Energia, Oomi, Valio &amp; Wärtsilä plus quality-manager interviews.
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="problem-details">
+          <ul class="surface-card problem-list">
+            <li class="problem-row">
+              <span class="icon-badge icon-bg-accent" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                  <path d="M12 2L2 7l10 5 10-5-10-5z" stroke="#115E59" stroke-width="2" stroke-linejoin="round"/>
+                  <path d="M2 17l10 5 10-5" stroke="#115E59" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M2 12l10 5 10-5" stroke="#115E59" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+              <div>
+                <h3 class="problem-row-title">Fragmented engineering sources</h3>
+                <p class="problem-row-desc">Testbed CSVs, EPDs, service visit reports, and methodology notes live across R&amp;D, fleet operations, and sales in incompatible formats.</p>
+              </div>
+            </li>
+            <li class="problem-row">
+              <span class="icon-badge icon-bg-warning" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                  <circle cx="18" cy="18" r="3" stroke="#B45309" stroke-width="2"/>
+                  <circle cx="6" cy="6" r="3" stroke="#B45309" stroke-width="2"/>
+                  <path d="M13 6h3a2 2 0 0 1 2 2v7" stroke="#B45309" stroke-width="2" stroke-linecap="round"/>
+                  <path d="M6 9v12" stroke="#B45309" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+              </span>
+              <div>
+                <h3 class="problem-row-title">Manual chasing &amp; silent conflicts</h3>
+                <p class="problem-row-desc">Sustainability analysts spend weeks tracking down missing voyage numbers or reconciling conflicting assumptions (e.g., 5,500 h/yr vs 6,000 h/yr across emails and methodology docs).</p>
+              </div>
+            </li>
+            <li class="problem-row">
+              <span class="icon-badge icon-bg-danger" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke="#B91C1C" stroke-width="2" stroke-linejoin="round"/>
+                  <line x1="12" y1="8" x2="12" y2="12" stroke="#B91C1C" stroke-width="2" stroke-linecap="round"/>
+                  <circle cx="12" cy="16" r="1" fill="#B91C1C"/>
+                </svg>
+              </span>
+              <div>
+                <h3 class="problem-row-title">High-stakes B2B &amp; greenwashing risk</h3>
+                <p class="problem-row-desc">Sales teams need clear customer messages fast, yet unverified claims (like “zero-emission ready”) risk regulatory penalties and customer distrust if not checked against approved evidence.</p>
+              </div>
+            </li>
+          </ul>
+
+          <div class="mandate-strip">
+            <p class="eyebrow">Field Research · Proventia &amp; IT Quality Managers</p>
+            <blockquote class="mandate-quote">
+              “Fragmented information is our #1 reporting obstacle — and sustainability disclosures must never be written solely by AI. People must review, decide, and stand behind every number.”
+            </blockquote>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 02: One Traceable Workspace + Interactive System Architecture -->
+    <section id="platform" class="band band-canvas">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">02 · One Traceable Workspace</p>
+          <h2 class="h2-section">AI reads and writes. Code calculates. People decide.</h2>
+          <p class="section-subtitle">
+            Every stage separates probabilistic AI assistance from deterministic calculations and mandatory human sign-off — keeping B2B customer communications consistent with official reporting.
+          </p>
+        </div>
+
+        <div class="panel-card">
+          <div class="diagram-head">
+            <p class="eyebrow">System Architecture · Hybrid RAG + Deterministic Calculation (click any layer)</p>
+            <div class="diagram-legend" aria-hidden="true">
+              <span class="legend-pair"><span class="swatch swatch-wtt"></span>AI-assisted</span>
+              <span class="legend-pair"><span class="swatch swatch-ttw"></span>Deterministic code</span>
+              <span class="legend-pair"><span class="swatch" style="background:#111E21"></span>Human governance</span>
+            </div>
+          </div>
+
+          <div class="diagram-scroll">
+            <div class="arch-flow">
+              <button type="button" class="arch-node" data-arch-node="corpus" aria-pressed="true">
+                <span class="arch-tag">CORPUS</span>
+                <span class="arch-title">55 Documents &amp; CSVs</span>
+                <span class="arch-desc">Reports · EPDs · Telemetry · Emails · Company Profile</span>
+              </button>
+
+              <svg aria-hidden="true" width="64" height="192" viewBox="0 0 64 192" fill="none">
+                <path d="M0 96 C30 96 30 44 57 44" stroke="#0F766E" stroke-width="2" stroke-linecap="round"/>
+                <polygon points="56,39 64,44 56,49" fill="#0F766E"/>
+                <path d="M0 96 C30 96 30 148 57 148" stroke="#18272B" stroke-width="2" stroke-linecap="round"/>
+                <polygon points="56,143 64,148 56,153" fill="#18272B"/>
+              </svg>
+
+              <div class="arch-layers-stack">
+                <button type="button" class="arch-node arch-node-rag" data-arch-node="rag" aria-pressed="false">
+                  <span class="arch-tag">KNOWLEDGE LAYER (RAG)</span>
+                  <span class="arch-desc" style="color: var(--text-primary); font-weight: 500;">Catalog → Entity Index → Fact Store</span>
+                </button>
+                <button type="button" class="arch-node arch-node-num" data-arch-node="num" aria-pressed="false">
+                  <span class="arch-tag">NUMERICAL LAYER (TRACECALC)</span>
+                  <span class="arch-desc" style="color: var(--text-primary); font-weight: 500;">Structured Store → FuelEU Modules → Trace Store</span>
+                </button>
+              </div>
+
+              <svg aria-hidden="true" width="64" height="192" viewBox="0 0 64 192" fill="none">
+                <path d="M0 44 C30 44 30 96 57 96" stroke="#0F766E" stroke-width="2" stroke-linecap="round"/>
+                <path d="M0 148 C30 148 30 96 57 96" stroke="#18272B" stroke-width="2" stroke-linecap="round"/>
+                <polygon points="56,91 64,96 56,101" fill="#18272B"/>
+              </svg>
+
+              <button type="button" class="arch-node" data-arch-node="llm" aria-pressed="false">
+                <span class="arch-tag">LLM AGENT + EVIDENCE GUARDS</span>
+                <span class="arch-pills">
+                  <span class="pill pill-accent">Consulting Chat</span>
+                  <span class="pill pill-accent">Narratives</span>
+                </span>
+                <span class="arch-guard-box">Fact Refs · Citation Check · Claim Guard</span>
+              </button>
+
+              <svg aria-hidden="true" width="56" height="192" viewBox="0 0 56 192" fill="none">
+                <line x1="0" y1="96" x2="49" y2="96" stroke="#111E21" stroke-width="2" stroke-linecap="round"/>
+                <polygon points="48,91 56,96 48,101" fill="#111E21"/>
+              </svg>
+
+              <button type="button" class="arch-node arch-node-dark" data-arch-node="human" aria-pressed="false">
+                <span class="arch-tag">HUMAN SIGN-OFF</span>
+                <span class="arch-title">Governed Output</span>
+                <span class="arch-desc">6-Role RBAC · Audit Log · Exported Cited PDF</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="arch-inspector">
+            <span class="arch-inspector-label" id="arch-inspector-label">CORPUS LAYER</span>
+            <span id="arch-inspector-desc">Ingests company profile YAML, Markdown reports, EPDs, voyage CSVs, and customer emails into one project-scoped catalog.</span>
+          </div>
+        </div>
+
+        <div class="stages-grid">
+          <article class="stage-card">
+            <div class="stage-top">
+              <div class="stage-badge-row">
+                <span class="icon-badge icon-bg-accent" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" stroke="#115E59" stroke-width="2" stroke-linejoin="round"/>
+                    <polyline points="14 2 14 8 20 8" stroke="#115E59" stroke-width="2" stroke-linejoin="round"/>
+                    <line x1="8" y1="13" x2="16" y2="13" stroke="#115E59" stroke-width="2" stroke-linecap="round"/>
+                  </svg>
+                </span>
+                <span class="eyebrow">Stage 01 · Organize</span>
+              </div>
+              <h3 class="h3-card">Documents, Facts &amp; Data Issues</h3>
+              <p class="stage-desc">Ingests reports, EPDs, telemetry CSVs, and emails. AI proposes facts anchored to line quotes; conflicts queue for human decision.</p>
+            </div>
+            <p class="stage-output">Output → Verified Fact Store + Conflict Audit</p>
+          </article>
+
+          <article class="stage-card">
+            <div class="stage-top">
+              <div class="stage-badge-row">
+                <span class="icon-badge icon-bg-accent" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                    <rect x="4" y="2" width="16" height="20" rx="2" stroke="#115E59" stroke-width="2"/>
+                    <line x1="8" y1="6" x2="16" y2="6" stroke="#115E59" stroke-width="2" stroke-linecap="round"/>
+                    <circle cx="9" cy="12" r="1.2" fill="#115E59"/><circle cx="15" cy="12" r="1.2" fill="#115E59"/>
+                    <circle cx="9" cy="16" r="1.2" fill="#115E59"/><circle cx="15" cy="16" r="1.2" fill="#115E59"/>
+                  </svg>
+                </span>
+                <span class="eyebrow">Stage 02 · Quantify</span>
+              </div>
+              <h3 class="h3-card">TraceCalc &amp; Missing-Data Requests</h3>
+              <p class="stage-desc">Deterministic modules (FuelEU Reg 2023/1805) compute figures in code. Missing inputs trigger tracked requests; what-ifs stay isolated.</p>
+            </div>
+            <p class="stage-output">Output → Full Dependency Tree &amp; Graph</p>
+          </article>
+
+          <article class="stage-card">
+            <div class="stage-top">
+              <div class="stage-badge-row">
+                <span class="icon-badge icon-bg-accent" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke="#115E59" stroke-width="2" stroke-linejoin="round"/>
+                    <polyline points="9 12 11 14 15 10" stroke="#115E59" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+                <span class="eyebrow">Stage 03 · Communicate</span>
+              </div>
+              <h3 class="h3-card">Claims Guard &amp; Audience Narratives</h3>
+              <p class="stage-desc">Drafts B2B customer, tender, management, or auditor narratives bound to traced facts, checked against the Claims Register before PDF export.</p>
+            </div>
+            <p class="stage-output">Output → Approved PDF + Source Citations</p>
+          </article>
+        </div>
+
+        <div class="ask-bar on-dark">
+          <div class="ask-bar-left">
+            <p class="eyebrow">Stage 04 · Ask (Available at Every Step)</p>
+            <h3 class="ask-bar-title">Grounded consulting chat across all documents &amp; traces</h3>
+          </div>
+          <p class="ask-bar-desc">
+            Answers ad-hoc B2B customer or auditor questions using RAG + live TraceCalc lookups — powered by local Ollama models so confidential engineering data never leaves company hardware.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 03: Inside the Working Prototype -->
+    <section id="prototype" class="band band-subtle">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">03 · Inside the Working Prototype</p>
+          <h2 class="h2-section">Concrete screens built and tested on 55 engineering documents</h2>
+          <p class="section-subtitle">
+            Every calculation, conflict, and claim below comes directly from our working Wartsilli Corpus demo. Click any graph node or control to inspect how traceability works.
+          </p>
+        </div>
+
+        <!-- Visual A: Interactive FuelEU Calculation Dependency Graph -->
+        <div class="panel-card">
+          <div class="diagram-head">
+            <p class="eyebrow">Interactive Trace Graph · fueleu_vessel:8972f4d3b897 (Nordic Tern · W-32DF)</p>
+            <div class="diagram-legend" aria-hidden="true">
+              <span class="legend-pair"><span class="swatch swatch-wtt"></span>WtT / Energy</span>
+              <span class="legend-pair"><span class="swatch swatch-ttw"></span>TtW Emissions</span>
+              <span class="legend-pair"><span class="swatch" style="background:#B45309"></span>Regulatory Factor</span>
+            </div>
+          </div>
+
+          <div class="diagram-scroll">
+            <div class="dag-flow">
+              <div class="dag-col dag-col-1">
+                <button type="button" class="dag-node" data-trace-node="wtt-mgo">
+                  <span class="dag-lbl">CALCULATED · WtT emissions of MGO</span>
+                  <span class="dag-val">3,430,261,800 gCO2eq</span>
+                </button>
+                <button type="button" class="dag-node" data-trace-node="wtt-lng">
+                  <span class="dag-lbl">CALCULATED · WtT emissions of LNG</span>
+                  <span class="dag-val">4,178,591,670 gCO2eq</span>
+                </button>
+                <button type="button" class="dag-node" data-trace-node="reward-energy">
+                  <span class="dag-lbl">CALCULATED · Reward-weighted energy</span>
+                  <span class="dag-val">464,082,445 MJ</span>
+                </button>
+                <button type="button" class="dag-node" data-trace-node="ttw-total">
+                  <span class="dag-lbl">CALCULATED · TtW emissions (MGO + LNG)</span>
+                  <span class="dag-val">17,811,781,341 gCO2eq</span>
+                </button>
+              </div>
+
+              <svg aria-hidden="true" width="84" height="260" viewBox="0 0 84 260" fill="none">
+                <path d="M0 28 C42 28 42 46 77 46" stroke="#0F766E" stroke-width="2"/>
+                <path d="M0 96 C42 96 42 46 77 46" stroke="#0F766E" stroke-width="2"/>
+                <path d="M0 164 C42 164 42 46 77 46" stroke="#5EEAD4" stroke-width="1.5"/>
+                <polygon points="76,41 84,46 76,51" fill="#0F766E"/>
+                <path d="M0 164 C42 164 42 130 77 130" stroke="#4B5E63" stroke-width="1.5"/>
+                <path d="M0 232 C42 232 42 130 77 130" stroke="#18272B" stroke-width="2"/>
+                <polygon points="76,125 84,130 76,135" fill="#18272B"/>
+              </svg>
+
+              <div class="dag-col dag-col-2">
+                <button type="button" class="dag-node dag-node-t2 dag-node-accent" data-trace-node="wtt-intensity">
+                  <span class="dag-lbl">CALCULATED · Well-to-tank intensity</span>
+                  <span class="dag-val">16.40 gCO2eq/MJ</span>
+                </button>
+                <button type="button" class="dag-node dag-node-t2" data-trace-node="ttw-intensity">
+                  <span class="dag-lbl">CALCULATED · Tank-to-wake intensity</span>
+                  <span class="dag-val">73.61 gCO2eq/MJ</span>
+                </button>
+                <button type="button" class="dag-node dag-node-t2 dag-node-warning" data-trace-node="f-wind">
+                  <span class="dag-lbl">FACTOR · Wind reward factor f_wind</span>
+                  <span class="dag-val">1 (standard factor)</span>
+                </button>
+              </div>
+
+              <svg aria-hidden="true" width="84" height="260" viewBox="0 0 84 260" fill="none">
+                <path d="M0 46 C42 46 42 130 77 130" stroke="#0F766E" stroke-width="2"/>
+                <path d="M0 130 L77 130" stroke="#18272B" stroke-width="2"/>
+                <path d="M0 214 C42 214 42 130 77 130" stroke="#B45309" stroke-width="2"/>
+                <polygon points="76,125 84,130 76,135" fill="#111E21"/>
+              </svg>
+
+              <button type="button" class="dag-node dag-node-dark on-dark" data-trace-node="headline-ghg">
+                <span class="eyebrow">Headline Result · EU Reg 2023/1805</span>
+                <span class="dag-headline-val">90.01 gCO2eq/MJ</span>
+                <span class="arch-desc" style="font-size: var(--fs-200);">GHG intensity of energy used on board</span>
+                <span class="dag-formula">GHGIE_actual = f_wind × (WtT + TtW)</span>
+                <span class="arch-desc">Above 2025 limit (89.34) · Click any node to open source Evidence panel</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Visuals B & C: Interactive Mini-Screens -->
+        <div class="mini-screens-grid">
+          <!-- Mini-Screen 1: Document Reader & AI Fact Extraction -->
+          <div class="panel-card mini-screen">
+            <div class="mini-screen-top">
+              <span class="mini-crumb">Documents › Service visit report: Kvarken Star</span>
+              <span class="pill pill-accent">current</span>
+            </div>
+
+            <div class="reader-split">
+              <div class="doc-pane">
+                <span class="doc-pane-title">Operational Data Summary</span>
+                <div class="doc-row"><span class="doc-row-k">Vessel Name</span><span class="doc-row-v">Kvarken Star</span></div>
+                <div class="doc-row"><span class="doc-row-k">Engine Type</span><span class="doc-row-v">2 × W-32DF</span></div>
+                <button type="button" class="doc-row" data-doc-line="L30" data-highlighted="true">
+                  <span class="doc-row-k">Total Engine Hours (L30)</span>
+                  <span class="doc-row-v">38,040 h</span>
+                </button>
+                <button type="button" class="doc-row" data-doc-line="L31" data-highlighted="false">
+                  <span class="doc-row-k">2025 Running Hours (L31)</span>
+                  <span class="doc-row-v">5,833 h</span>
+                </button>
+              </div>
+
+              <div class="ai-sidebar">
+                <span class="eyebrow">Suggested Facts (2)</span>
+                <div class="ai-fact-card">
+                  <span class="fact-key" id="suggested-fact-key">vessel.V04.engine_hours</span>
+                  <span class="fact-val" id="suggested-fact-val">38,040 h</span>
+                  <span class="fact-quote" id="suggested-fact-quote">Quote: Operational Data Summary, L30</span>
+                  <div class="fact-actions">
+                    <button type="button" class="btn btn-sm btn-primary" data-fact-action="accepted">Accept</button>
+                    <button type="button" class="btn btn-sm btn-secondary" data-fact-action="rule">Make rule</button>
+                    <button type="button" class="btn btn-sm btn-secondary" data-fact-action="rejected">Reject</button>
+                  </div>
+                  <p class="fact-status-line" id="fact-status-line">Pending review — click an action to simulate ingestion.</p>
+                </div>
+              </div>
+            </div>
+
+            <p class="editorial-caption">AI proposes figures anchored to exact line quotes; nothing enters the fact store until accepted.</p>
+          </div>
+
+          <!-- Mini-Screen 2: Conflict Resolution & Claims Guard -->
+          <div class="panel-card mini-screen">
+            <div class="mini-screen-top">
+              <span class="mini-crumb">Data issues › Conflict: assumption.cruise.hours</span>
+              <span class="pill pill-warning" id="conflict-impact-pill">Affects 2 traces</span>
+            </div>
+
+            <div class="comp-grid">
+              <button type="button" class="comp-btn" data-conflict-opt="rule-winner" aria-pressed="true">
+                <span class="comp-val">5,500 h/yr · rule winner</span>
+                <span class="comp-src">methodology_note_cat11_v3.md</span>
+              </button>
+              <button type="button" class="comp-btn" data-conflict-opt="override" aria-pressed="false">
+                <span class="comp-val">6,000 h/yr · competing</span>
+                <span class="comp-src">email_customer_K3_W-32DF.eml</span>
+              </button>
+            </div>
+
+            <div class="decision-bar">
+              <span id="decision-summary">Decision: Accept rule winner (5,500 h/yr) · 0 traces stale</span>
+              <button type="button" class="btn btn-sm btn-primary" id="save-decision-btn">Save decision</button>
+            </div>
+
+            <div class="claim-alert">
+              <span class="claim-alert-tag">CLAIMS REGISTER · C02 REJECTED</span>
+              <p class="claim-alert-text">
+                “W-32DF is a zero-emission ready engine” — Blocked in 2 customer emails (no validated zero-carbon fuel evidence).
+              </p>
+            </div>
+
+            <p class="editorial-caption">Humans decide conflicts with logged rationale; unapproved claims are blocked before publication.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 04: Full-Stack Prototype Contribution -->
+    <section id="fullstack" class="band band-canvas">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">04 · My Full-Stack Prototype Contribution</p>
+          <h2 class="h2-section">Engineered end-to-end for governance, auditability, and cross-team B2B sign-off</h2>
+          <p class="section-subtitle">
+            As full-stack prototype developer, I built the working backend, frontend, server-enforced RBAC, immutable audit trail, and interactive traceability interfaces.
+          </p>
+        </div>
+
+        <div class="fullstack-grid">
+          <div class="capability-grid">
+            <article class="cap-card">
+              <div class="cap-tag-row">
+                <span class="icon-badge icon-badge-sm icon-bg-accent" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
+                    <rect x="3" y="11" width="18" height="11" rx="2" stroke="#115E59" stroke-width="2"/>
+                    <path d="M7 11V7a5 5 0 0 1 10 0v4" stroke="#115E59" stroke-width="2" stroke-linecap="round"/>
+                  </svg>
+                </span>
+                <span class="eyebrow">Backend · RBAC</span>
+              </div>
+              <h3 class="cap-title">6-Role Access Control</h3>
+              <p class="cap-desc">Server-enforced permissions for Analyst, Head of Sustainability, Engineer/R&amp;D, Sales/Tender, Auditor (read-only), and Admin so sales teams can draft B2B tenders without bypassing sustainability approval.</p>
+            </article>
+
+            <article class="cap-card">
+              <div class="cap-tag-row">
+                <span class="icon-badge icon-badge-sm icon-bg-accent" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
+                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" stroke="#115E59" stroke-width="2"/>
+                    <polyline points="14 2 14 8 20 8" stroke="#115E59" stroke-width="2"/>
+                    <polyline points="9 15 11 17 15 13" stroke="#115E59" stroke-width="2" stroke-linecap="round"/>
+                  </svg>
+                </span>
+                <span class="eyebrow">Governance · Audit</span>
+              </div>
+              <h3 class="cap-title">Immutable Audit Log</h3>
+              <p class="cap-desc">Records every human decision — project rules, conflict overrides, claim approvals, and narrative sign-offs — with who, when, what, and why, exportable as CSV.</p>
+            </article>
+
+            <article class="cap-card">
+              <div class="cap-tag-row">
+                <span class="icon-badge icon-badge-sm icon-bg-accent" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
+                    <circle cx="18" cy="5" r="3" stroke="#115E59" stroke-width="2"/>
+                    <circle cx="6" cy="12" r="3" stroke="#115E59" stroke-width="2"/>
+                    <circle cx="18" cy="19" r="3" stroke="#115E59" stroke-width="2"/>
+                    <line x1="8.6" y1="13.5" x2="15.4" y2="17.5" stroke="#115E59" stroke-width="2"/>
+                    <line x1="15.4" y1="6.5" x2="8.6" y2="10.5" stroke="#115E59" stroke-width="2"/>
+                  </svg>
+                </span>
+                <span class="eyebrow">Frontend · Traceability</span>
+              </div>
+              <h3 class="cap-title">Interactive Calculation &amp; Evidence Views</h3>
+              <p class="cap-desc">Built synchronized tree explanations, node-edge dependency graphs, input tables, and jump-to-line document readers for instant customer or auditor drill-down.</p>
+            </article>
+
+            <article class="cap-card">
+              <div class="cap-tag-row">
+                <span class="icon-badge icon-badge-sm icon-bg-accent" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
+                    <polyline points="9 11 12 14 22 4" stroke="#115E59" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11" stroke="#115E59" stroke-width="2" stroke-linecap="round"/>
+                  </svg>
+                </span>
+                <span class="eyebrow">Workflow · Publishing</span>
+              </div>
+              <h3 class="cap-title">5-Step Governed Narrative Pipeline</h3>
+              <p class="cap-desc">Implemented Request → Content Plan → Citation-Checked Draft → Approval → Export PDF with automatic stale-input detection and a bundled Sources Appendix.</p>
+            </article>
+          </div>
+
+          <div class="panel-card governance-matrix">
+            <div>
+              <p class="eyebrow">Team Governance · Server-Enforced Roles (click a role)</p>
+              <h3 class="h3-card" style="margin-top: 8px;">How your organization collaborates safely</h3>
+              <div class="roles-list">
+                <button type="button" class="role-btn" data-role="analyst" aria-pressed="true">
+                  <span class="role-name">Analyst</span>
+                  <span class="role-scope">Resolves conflicts · runs TraceCalc · drafts B2B narratives</span>
+                </button>
+                <button type="button" class="role-btn" data-role="head" aria-pressed="false">
+                  <span class="role-name">Head of Sustainability</span>
+                  <span class="role-scope">Approves rules, claims &amp; freezes final customer texts</span>
+                </button>
+                <button type="button" class="role-btn" data-role="engineer" aria-pressed="false">
+                  <span class="role-name">Engineer / R&amp;D</span>
+                  <span class="role-scope">Verifies testbed data · answers missing-value requests</span>
+                </button>
+                <button type="button" class="role-btn" data-role="sales" aria-pressed="false">
+                  <span class="role-name">Sales / Tender Team</span>
+                  <span class="role-scope">Creates tender scopes · proposes customer claims &amp; drafts</span>
+                </button>
+                <button type="button" class="role-btn" data-role="auditor" aria-pressed="false">
+                  <span class="role-name">Auditor (Read-only)</span>
+                  <span class="role-scope">Inspects traces, audit logs &amp; asks read-only questions</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="role-perm-bar">
+              <span class="eyebrow" id="role-perm-heading">Permissions · Anna Analyst</span>
+              <div class="perm-chips" id="role-perm-chips">
+                <span class="perm-chip" data-allowed="true">✓ Resolve Data Issues</span>
+                <span class="perm-chip" data-allowed="true">✓ Run TraceCalc</span>
+                <span class="perm-chip" data-allowed="true">✓ Draft Narratives</span>
+                <span class="perm-chip" data-allowed="false">— Final Sign-off</span>
+              </div>
+              <p class="arch-desc">+ Admin role for workspace &amp; local Ollama model configuration</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 05: Real Scenario Proof & Exported Customer PDF -->
+    <section id="proof" class="band band-subtle">
+      <div class="container proof-grid">
+        <div class="problem-intro">
+          <p class="eyebrow">05 · Real Scenario Proof &amp; Expert Validation</p>
+          <h2 class="h2-section">From raw voyage CSV to customer-ready ESG proof</h2>
+          <p class="section-subtitle">
+            Validated end-to-end on the Wartsilli Corpus — 55 realistic engineering, fleet, supplier, and methodology documents modeled on Wärtsilä's 2025 public disclosures.
+          </p>
+
+          <ul class="surface-card ledger-list" style="margin-top: 8px;">
+            <li class="ledger-row">
+              <div class="ledger-tag-col">
+                <span class="ledger-key">INGESTED</span>
+              </div>
+              <p class="ledger-detail">55 documents — telemetry CSVs, FAT reports, EPDs, service visits, and supplier emails.</p>
+            </li>
+            <li class="ledger-row">
+              <div class="ledger-tag-col">
+                <span class="ledger-key">BLOCKED CLAIM</span>
+                <span class="pill pill-danger">C02 · Rejected</span>
+              </div>
+              <p class="ledger-detail">Caught unapproved “W-32DF is a zero-emission ready engine” in customer emails before external reuse.</p>
+            </li>
+            <li class="ledger-row">
+              <div class="ledger-tag-col">
+                <span class="ledger-key">CALCULATED</span>
+                <span class="pill pill-accent">FuelEU 2023/1805</span>
+              </div>
+              <p class="ledger-detail">Nordic Tern W-32DF: 90.01 gCO2eq/MJ (16.40 WtT + 73.61 TtW; 201,977 EUR compliance impact).</p>
+            </li>
+            <li class="ledger-row">
+              <div class="ledger-tag-col">
+                <span class="ledger-key">DELIVERED</span>
+              </div>
+              <p class="ledger-detail">Approved B2B customer ESG contribution with 6 inline citations &amp; bundled Sources Appendix PDF.</p>
+            </li>
+          </ul>
+        </div>
+
+        <div class="proof-right">
+          <div class="surface-card pdf-card">
+            <div class="mini-screen-top">
+              <span class="eyebrow">Exported Customer PDF · W-32DF Emission</span>
+              <span class="pill pill-accent">Approved by Henrik</span>
+            </div>
+            <p class="pdf-excerpt">
+              “The W-32DF engine has a rated power of 8.6 MW
+              <button type="button" class="cite-btn" data-cite="1" aria-pressed="true" aria-label="Highlight citation 1">[1]</button>,
+              specific fuel consumption of 188 g/kWh at 100% load
+              <button type="button" class="cite-btn" data-cite="2" aria-pressed="false" aria-label="Highlight citation 2">[2]</button>,
+              and methane slip of 3.0 g CH4/kWh
+              <button type="button" class="cite-btn" data-cite="3" aria-pressed="false" aria-label="Highlight citation 3">[3]</button>.”
+            </p>
+            <div class="appendix-box">
+              <table class="appendix-table">
+                <caption class="visually-hidden">Exported PDF Sources Appendix</caption>
+                <thead>
+                  <tr>
+                    <th scope="col">Citation</th>
+                    <th scope="col">Source Document</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr data-appendix-row="1" data-highlighted="true">
+                    <td class="appendix-ref">[1] 8.6 MW</td>
+                    <td>methodology_note_cat11_v3.md</td>
+                  </tr>
+                  <tr data-appendix-row="2" data-highlighted="false">
+                    <td class="appendix-ref">[2] 188 g/kWh</td>
+                    <td>FAT_report_W-32DF.md · testbed_FAT.csv</td>
+                  </tr>
+                  <tr data-appendix-row="3" data-highlighted="false">
+                    <td class="appendix-ref">[3] 3.0 g CH4/kWh</td>
+                    <td>methodology_note_cat11_v3.md</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="surface-card">
+            <p class="eyebrow">Proventia Validation &amp; Local-First Scope</p>
+            <ul class="validation-bullets">
+              <li>Strong fit for mid-to-large industrial companies managing cross-department sustainability data.</li>
+              <li>High interest in connecting product-level improvements to company-wide totals &amp; B2B channels.</li>
+              <li>Runs on local Ollama models (gemma4:12b, qwen3.5) with zero cloud dependency; next phase targets automated ERP/PLM connectors and multi-company testing.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="links" class="band band-dark">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-bio">
+          <p class="eyebrow">Portfolio · Sustainability Storyteller</p>
+          <h2 class="footer-name">Leran Lu</h2>
+          <p class="footer-sub">
+            Full-stack developer building trustworthy, audit-ready sustainability software for industrial and B2B teams. Based in Oulu, Finland.
+          </p>
+          <div class="hero-actions">
+            <a href="mailto:luleran2010@hotmail.com" class="btn btn-lg btn-primary">luleran2010@hotmail.com</a>
+            <button type="button" class="btn btn-lg btn-dark-ghost" id="copy-email-btn">Copy Email</button>
+          </div>
+        </div>
+
+        <div class="footer-links-card">
+          <p class="eyebrow">Explore the Prototype</p>
+          <a href="https://youtu.be/ToNzo_HAwO8" target="_blank" rel="noopener noreferrer" class="footer-link-row">
+            <span class="footer-link-label">Demo Video (YouTube)</span>
+            <span class="footer-link-url">youtu.be/ToNzo_HAwO8 ↗</span>
+          </a>
+          <a href="https://github.com/luleran2010/storyteller" target="_blank" rel="noopener noreferrer" class="footer-link-row">
+            <span class="footer-link-label">Platform Repository</span>
+            <span class="footer-link-url">github.com/luleran2010/storyteller ↗</span>
+          </a>
+          <a href="https://github.com/luleran2010/wartsilli-corpus" target="_blank" rel="noopener noreferrer" class="footer-link-row">
+            <span class="footer-link-label">Wartsilli Corpus (Data)</span>
+            <span class="footer-link-url">github.com/luleran2010/wartsilli-corpus ↗</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>Demola Oulu 2026 · Team: Leran Lu, Emmi Peltonen &amp; Kari Rasinkangas</span>
+        <span class="footer-honesty">Built with verifiable sources · Zero fabricated figures</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Native Modal Dialog 1: Trace Node Evidence Inspector -->
+  <dialog id="evidence-dialog" closedby="any" aria-labelledby="evidence-dialog-title">
+    <div class="dialog-header">
+      <h1 id="evidence-dialog-title" class="dialog-title">Trace Evidence</h1>
+      <form method="dialog">
+        <button type="submit" class="btn btn-sm btn-secondary" autofocus>Close</button>
+      </form>
+    </div>
+    <div class="dialog-body">
+      <p class="eyebrow" id="ev-scope">TRACE STEP · fueleu_vessel:8972f4d3b897</p>
+      <p id="ev-summary" class="section-subtitle"></p>
+      <dl class="evidence-kv">
+        <dt class="evidence-k">VALUE</dt>
+        <dd class="evidence-v" id="ev-value"></dd>
+        <dt class="evidence-k">FORMULA / BASIS</dt>
+        <dd class="evidence-v" id="ev-formula"></dd>
+        <dt class="evidence-k">SOURCE / EVIDENCE</dt>
+        <dd class="evidence-v" id="ev-source"></dd>
+        <dt class="evidence-k">ENTITY &amp; PERIOD</dt>
+        <dd class="evidence-v" id="ev-entity"></dd>
+        <dt class="evidence-k">NOTES</dt>
+        <dd class="evidence-v" id="ev-notes"></dd>
+      </dl>
+    </div>
+  </dialog>
+
+  <!-- Native Modal Dialog 2: YouTube Demo Showcase -->
+  <dialog id="demo-dialog" class="dialog-wide" closedby="any" aria-labelledby="demo-dialog-title">
+    <div class="dialog-header">
+      <h1 id="demo-dialog-title" class="dialog-title">Sustainability Storyteller — Demo Showcase</h1>
+      <form method="dialog">
+        <button type="submit" class="btn btn-sm btn-secondary" autofocus>Close</button>
+      </form>
+    </div>
+    <div class="dialog-body">
+      <div id="demo-video-frame" class="video-frame">
+        <iframe
+          id="demo-iframe"
+          title="Sustainability Storyteller Demo Video Showcase"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen
+        ></iframe>
+      </div>
+      <div id="demo-file-fallback" class="video-fallback-card" hidden>
+        <img
+          src="https://i.ytimg.com/vi/ToNzo_HAwO8/hqdefault.jpg"
+          alt="Sustainability Storyteller demo video preview"
+          class="video-fallback-thumb"
+        >
+        <div class="video-fallback-scrim">
+          <a href="https://youtu.be/ToNzo_HAwO8" target="_blank" rel="noopener noreferrer" class="btn btn-lg btn-primary">Watch Demo on YouTube ↗</a>
+          <p class="video-fallback-note">YouTube blocks embedded iframes opened via <code>file://</code>; embedded playback loads automatically over <code>http://</code> or <code>https://</code>.</p>
+        </div>
+      </div>
+      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px;">
+        <p class="editorial-caption">If the embedded player is blocked offline or by a browser setting, open the video directly on YouTube.</p>
+        <a href="https://youtu.be/ToNzo_HAwO8" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">Open on YouTube ↗</a>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
